@@ -166,11 +166,11 @@ Formatting '.\Builds\AUXGold\pram.img', fmt=raw size=256`
 9. Launch __gold.bat__
 10. Launch __AWS 95 Tune-Up Installer__ from disk __AWS 95 Tune-Up__
 
-![image.png](/.attachments/image-cdcac603-3b23-49a0-9198-d4a4c2b5e742.png)
+![image](https://user-images.githubusercontent.com/96668487/207166877-66800c8e-3762-4e8c-80e1-4ee78b164337.png)
 
 11. Choose __Switch Disk__ until you are on __A/UX Volume /__ and then choose __Install__
 
-![image](https://user-images.githubusercontent.com/96668487/207036781-e7a5ef67-24cf-41d7-a8aa-9a2bc53ed609.png)
+![image](https://user-images.githubusercontent.com/96668487/207166913-ad9fee4d-cfdf-4d97-8e80-1dccf51c802e.png)
 
 12. Once complete, choose restart, again QEMU will likely crash, close QEMU
 
