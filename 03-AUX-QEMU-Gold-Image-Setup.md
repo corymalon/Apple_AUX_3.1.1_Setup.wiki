@@ -1,3 +1,8 @@
+# Prerequisites
+1. You have configured QEMU per the [Build Environment Configuration](https://github.com/corymalon/Apple_AUX_3.1.1_Setup/wiki/02-Build-Environment-Configuration) guide.
+
+# Creating a Gold Image
+
 ## Creating Disks
 1. Launch `cmd` in `%userprofile%\Documents\AUX_Dev\QEMU`
 2. Execute `qemu-img.exe create -f raw -o size=2G .\Builds\AUXGold\root.img
