@@ -183,6 +183,7 @@
 -M q800 ^
 -display sdl ^
 -serial stdio ^
+-nic tap,model=dp83932,mac=08:00:07:12:34:56,ifname=TapQemu1 ^
 -bios ..\..\ROM\Quadra800.rom ^
 -g 800x600x8 ^
 -drive file=pram.img,format=raw,if=mtd ^
@@ -204,21 +205,21 @@
    * `passwd`
 9. Disable autologon
    * `mv /mac/sys/Login\ System\ Folder/Preferences/Autologin /mac/sys/Login\ System\ Folder/Preferences/Autologin.disabled`
-10. Configure IP address (Use these parameters for QEMU)
+10. Configure IP address - Select an address outside of your DHCP range. You will need to know your network submask (typically 255.255.255.0 for bog standard home configs), your gateway address, and nameserver address for DNS. These two items are typically your home router's IP address. Replace `x.x.x.x` with the appropriate addresses for your network.
 ```
 newconfig
 y
 aux
 
-10.0.2.15
-255.255.255.0
+x.x.x.x
+x.x.x.x
 y
 ```
 11. Reboot
 12. Set default route
-`/usr/etc/route add default 10.0.2.2 1`
+`/usr/etc/route add default x.x.x.x 1`
 13. Set DNS
-   * `echo nameserver 10.0.2.3 > /etc/resolv.conf`
+   * `echo nameserver x.x.x.x > /etc/resolv.conf`
 14. Update /etc/inittab (shown through the UI, vi is not for the faint of heart)
    * Update keys as described on aux-penelope
 ```
