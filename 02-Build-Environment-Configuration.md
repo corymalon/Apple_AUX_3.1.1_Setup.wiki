@@ -23,5 +23,13 @@
 6. Get the latest stable version of OpenVPN from: https://openvpn.net/community-downloads/
 7. Launch the installer and do a custom install
 8. Mark everything as not being installed ___EXCEPT___ for TAP-Windows6
+
+![image](https://user-images.githubusercontent.com/96668487/207415969-ffa94715-e80f-4b3b-92ec-53822a45928b.png)
+
 9. Rename your new adapter to TapQemu1
+
+![image](https://user-images.githubusercontent.com/96668487/207415996-2a3d9906-fb49-45fd-bf73-9d44f84a3cb9.png)
+
 10. Bridge your TAP interface with your network connection. (I had trouble bridging with my WiFi adapter, your mileage may vary there.)
+
+![image](https://user-images.githubusercontent.com/96668487/207416053-0cc8a42a-be8c-427a-9b0b-9f962be7c3be.png)
