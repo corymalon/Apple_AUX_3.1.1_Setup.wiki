@@ -6,11 +6,8 @@
 ## Creating Disks
 1. Launch `cmd` in `%userprofile%\Documents\AUX_Dev\QEMU`
 2. Execute `qemu-img.exe create -f raw -o size=2G .\Builds\AUXGold\root.img
-Formatting '.\Builds\AUXGold\root.img', fmt=raw size=2147483648`
 3. Execute: `qemu-img.exe create -f raw -o size=2G .\Builds\AUXGold\opt.img
-Formatting '.\Builds\AUXGold\opt.img', fmt=raw size=2147483648`
 4. Execute: `qemu-img.exe create -f raw .\Builds\AUXGold\pram.img 256b
-Formatting '.\Builds\AUXGold\pram.img', fmt=raw size=256`
 
 ## Create Batch Config
 1. Navigate to `%userprofile%Documents\AUX_Dev\QEMU\Builds\AUXGold`
