@@ -11,6 +11,7 @@
 -M q800 ^
 -display sdl ^
 -serial stdio ^
+-nic tap,model=dp83932,mac=08:00:07:12:34:56,ifname=TapQemu1 ^
 -bios ..\..\ROM\Quadra800.rom ^
 -g 800x600x8 ^
 -drive file=pram.img,format=raw,if=mtd ^
@@ -36,6 +37,7 @@
 -M q800 ^
 -display sdl ^
 -serial stdio ^
+-nic tap,model=dp83932,mac=08:00:07:12:34:56,ifname=TapQemu1 ^
 -bios ..\..\ROM\Quadra800.rom ^
 -g 800x600x8 ^
 -drive file=pram.img,format=raw,if=mtd ^
