@@ -16,6 +16,7 @@ A non-exhaustive list of resources I've used to compile this process and documen
 * https://68kmla.org/bb/index.php?forums/nix.30/
 * http://toastytech.com/guis/aux.html
 * https://macintoshgarden.org/apps/aux-apple-unix-68k-version-301-31-update
+* http://longview.be/fun-with-apple-aux-on-a-iifx.html
 
 ## Jagubox Resources
 * http://ftpmirror.your.org/pub/misc/jagubox/
