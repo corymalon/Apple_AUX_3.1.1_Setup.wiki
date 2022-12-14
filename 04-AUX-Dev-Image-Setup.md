@@ -1,3 +1,7 @@
+# IMPORTANT!
+There are some steps that will be changing soon in this procedure.
+
+
 # Prerequisites
 1. You have followed the [Gold Image](https://github.com/corymalon/Apple_AUX_3.1.1_Setup/wiki/03-AUX-QEMU-Gold-Image-Setup) creation process
 2. You have copied everything in `AUXGold` to `%userprofile%\Documents\AUX_Dev\QEMU\Builds\AUXDev` and have renamed `gold.bat` to `dev.bat`.
