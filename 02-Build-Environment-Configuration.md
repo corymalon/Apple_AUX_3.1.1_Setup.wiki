@@ -33,3 +33,6 @@
 10. Bridge your TAP interface with your network connection. (I had trouble bridging with my WiFi adapter, your mileage may vary there.)
 
 ![image](https://user-images.githubusercontent.com/96668487/207416053-0cc8a42a-be8c-427a-9b0b-9f962be7c3be.png)
+
+# Note on TAP networking with A/UX
+Doing remote login for administration appears to work ok. File services like FTP and NFS running in A/UX appear to crash QEMU when pushing bulk data up to the machine. Not sure why this is at this time.
