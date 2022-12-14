@@ -16,8 +16,7 @@
    - AUX_3.1_Update.iso
    - AUX301.iso
    - AUXBootfloppy.img
-   - Jagubox.img
-   - Nleymann.img
+   - optsw.img
    - Patches.img
    - TuneUp.img
 6. Get the latest stable version of OpenVPN from: https://openvpn.net/community-downloads/
